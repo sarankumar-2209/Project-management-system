@@ -1,0 +1,349 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\admin\\admindashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\register.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|c:\\users\\saran\\desktop\\instituteregistrationsystem\\instituteregistrationsystem\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\register.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\projectmanager\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\projectmanager\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\teammember\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\teammember\\dashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\teamlead\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\teamlead\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\teammember\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\teammember\\dashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\admin\\admindashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\activation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\activation.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\adminlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\adminlogin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\activation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\activation.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\forgotpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\forgotpassword.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\forgotpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\forgotpassword.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\projectmanagerlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\projectmanagerlogin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\instituteregistrationsystem\\customroleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C6A9961-291F-4224-9FEF-AC0067058D12}|InstituteRegistrationSystem\\InstituteRegistrationSystem.csproj|solutionrelative:instituteregistrationsystem\\customroleprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ProjectManager\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\ProjectManager\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ProjectManager\\Dashboard.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\ProjectManager\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-02T08:29:54.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAswKIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:28:22.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\TeamMember\\Dashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-07-02T08:27:53.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Dashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamLead\\Dashboard.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\TeamLead\\Dashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\TeamLead\\Dashboard.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\TeamLead\\Dashboard.aspx.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-02T08:27:22.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ForgotPassword.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ForgotPassword.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\ForgotPassword.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ForgotPassword.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\ForgotPassword.aspx.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAQwAIBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T16:31:13.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ForgotPassword.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ForgotPassword.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\ForgotPassword.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ForgotPassword.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\ForgotPassword.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T16:30:35.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Login.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Login.aspx.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAswKkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T08:59:20.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Login.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Login.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Login.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T08:58:45.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAA9wHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T13:06:50.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Web.config",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Web.config",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Web.config",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Web.config",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAqwGMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-30T08:59:46.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Register.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Register.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Register.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Register.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T08:56:30.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminDashboard.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Admin\\AdminDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T13:06:16.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Activation.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Activation.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Activation.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Activation.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Activation.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T08:57:26.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Activation.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Activation.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Activation.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Activation.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Activation.aspx.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAQwHUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T08:58:03.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Site.Master",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Site.Master",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Site.Master",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T14:23:57.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Register.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\Register.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\Register.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\Register.aspx.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAYwJ0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T08:56:57.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CustomRoleProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\CustomRoleProvider.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\CustomRoleProvider.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\CustomRoleProvider.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\CustomRoleProvider.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAA6wFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T09:20:52.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\AdminLogin.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\AdminLogin.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\AdminLogin.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\AdminLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T12:56:31.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProjectManagerLogin.aspx",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ProjectManagerLogin.aspx",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\ProjectManagerLogin.aspx",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\ProjectManagerLogin.aspx",
+              "RelativeToolTip": "InstituteRegistrationSystem\\ProjectManagerLogin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T12:57:25.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminLogin.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\AdminLogin.aspx.cs",
+              "RelativeDocumentMoniker": "InstituteRegistrationSystem\\AdminLogin.aspx.cs",
+              "ToolTip": "C:\\Users\\Saran\\Desktop\\InstituteRegistrationSystem\\InstituteRegistrationSystem\\AdminLogin.aspx.cs",
+              "RelativeToolTip": "InstituteRegistrationSystem\\AdminLogin.aspx.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAgwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T12:59:10.14Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
